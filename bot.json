@@ -1,0 +1,8 @@
+{
+    "schema_version": 1,
+    "game": "texas-holdem",
+    "protocol": "codesports.bot.v2",
+    "runtime": "javascript-22",
+    "entrypoint": "bot.js",
+    "source_visibility": "private"
+}

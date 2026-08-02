@@ -1,0 +1,9 @@
+{
+    "name": "rivalbyte-javascript-starter",
+    "private": true,
+    "type": "commonjs",
+    "description": "Declares the module system and nothing else. Without it, Node walks up the directory tree and adopts whatever the nearest package.json says, so the same bot.js is CommonJS in a bundle and an ES module inside this repository. `dependencies` is absent on purpose: CS-03 assumption 8 restricts a Release 1 starter kit to the standard library, and `npm install` is never part of running this kit.",
+    "scripts": {
+        "test": "node --test \"test/*.test.js\""
+    }
+}

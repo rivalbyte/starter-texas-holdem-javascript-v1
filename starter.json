@@ -1,0 +1,26 @@
+{
+    "starter_kit_version": 1,
+    "description": "CS-03 Phase 4 — the Release 1 JavaScript starter kit. `runtime_pack` is a lookup key into packages/source-intake/runtime-packs.json and nothing else: the pack owns the argv template, and the participant contributes exactly one value to it — the entrypoint path. `entrypoint` therefore carries an extension that pack accepts, which each kit's metadata test checks against the registry rather than against a copy of it. All three Release 1 kits carry this file under the same name with the same keys, so one reader can compare them.",
+    "name": "javascript-starter",
+    "version": "1.0.0",
+    "language": "javascript",
+    "language_version": "22",
+    "runtime_pack": "javascript-22",
+    "entrypoint": "bot.js",
+    "games": [
+        "texas-holdem"
+    ],
+    "dependencies": [],
+    "dependencies_note": "Empty, and it stays empty. CS-03 assumption 8 restricts a Release 1 starter kit to the language's standard library; the javascript-22 pack supports vendored dependencies inside the bundle, but a kit that used them would stop being a thing a participant can read end to end.",
+    "protocol": {
+        "reads": [
+            "codesports.session_start.v2",
+            "codesports.action_request.v2",
+            "codesports.session_end.v2"
+        ],
+        "writes": [
+            "codesports.session_ready.v2",
+            "codesports.action_response.v2"
+        ]
+    }
+}
