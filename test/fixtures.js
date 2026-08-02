@@ -31,7 +31,7 @@ function findFixtures() {
     candidate = path.dirname(candidate);
   }
 
-  return path.resolve(__dirname, '..', 'packages', 'protocol', 'fixtures');
+  return path.resolve(__dirname, '..', '..', '..', '..', '..', 'packages', 'protocol', 'fixtures');
 }
 
 const FIXTURES = findFixtures();
